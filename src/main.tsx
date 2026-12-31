@@ -1,0 +1,15 @@
+import { createRoot } from 'react-dom/client'
+import '@fontsource/cormorant-garamond/latin-400.css'
+import '@fontsource/cormorant-garamond/latin-500.css'
+import '@fontsource/cormorant-garamond/latin-400-italic.css'
+import '@fontsource/playfair-display/latin-400-italic.css'
+import '@fontsource/instrument-serif/latin-400.css'
+import '@fontsource/instrument-serif/latin-400-italic.css'
+import '@fontsource-variable/manrope/wght.css'
+import '@fontsource/la-belle-aurore/latin-400.css'
+import './styles/base.css'
+import './styles/frame.css'
+import './styles/chapters.css'
+import App from './App'
+
+createRoot(document.getElementById('root')!).render(<App />)
